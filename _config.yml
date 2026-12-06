@@ -1,0 +1,45 @@
+# Site Settings
+locale: "en-US"
+title: "Hussien Mohamed - CTI & Threat Research"
+title_separator: "|"
+subtitle: "Cyber Threat Intelligence, Malware Analysis, and Incident Response."
+name: "Hussien Mohamed"
+description: "Personal security research blog documenting threat actor profiling, malware analysis, and CTI engineering."
+url: "https://hussienmsalah.github.io"
+baseurl: ""
+
+# Author & Sidebar
+author:
+  name   : "Hussien Mohamed"
+  avatar : "/assets/images/profile.png"
+  bio    : "Cyber Threat Intelligence Analyst & Engineer."
+  location: "Egypt"
+  links:
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/HussienMsalah"
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: "https://linkedin.com"
+
+# Theme (Minimal Mistakes)
+remote_theme: "mmistakes/minimal-mistakes"
+minimal_mistakes_skin: "dark"
+
+# Build Settings
+markdown: kramdown
+highlighter: rouge
+permalink: /:categories/:title/
+
+# Navigation Links
+navigation:
+  - title: "Home"
+    url: "/"
+  - title: "Posts"
+    url: "/posts/"
+  - title: "Categories"
+    url: "/categories/"
+  - title: "Tags"
+    url: "/tags/"
+  - title: "About"
+    url: "/about/"
